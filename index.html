@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Happy Birthday, My Love ❤️</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@400;600;700&family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Floating Hearts Background -->
+    <div class="floating-hearts"></div>
+    
+    <!-- Hero Section -->
+    <section class="hero" id="hero">
+        <div class="hero-content">
+            <h1 class="hero-title fade-in">Happy Birthday, My Love ❤️</h1>
+            <p class="hero-subtitle fade-in-delay">From your forever person — Jeshmean</p>
+            <div class="confetti-container"></div>
+        </div>
+        <div class="scroll-indicator">
+            <span>Scroll for more</span>
+            <div class="scroll-arrow">↓</div>
+        </div>
+    </section>
+
+    <!-- Message Section -->
+    <section class="message-section" id="message">
+        <div class="container">
+            <div class="message-card">
+                <h2 class="section-title">A Letter to You</h2>
+                <div class="typing-container">
+                    <p id="typing-text" class="typing-text"></p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Memories Section -->
+    <section class="memories-section" id="memories">
+        <div class="container">
+            <h2 class="section-title">Our Beautiful Memories</h2>
+            <div class="gallery">
+                <div class="gallery-item gift-wrapped" data-image="1">
+                    <div class="gift-wrap">
+                        <div class="gift-paper"></div>
+                        <div class="gift-ribbon ribbon-horizontal"></div>
+                        <div class="gift-ribbon ribbon-vertical"></div>
+                        <div class="gift-bow">🎀</div>
+                        <div class="gift-label">Click to open</div>
+                    </div>
+                    <img src="pout.png" alt="Fun times together" class="gift-content">
+                    <div class="gallery-overlay">
+                        <p>Fun times together</p>
+                    </div>
+                </div>
+                <div class="gallery-item gift-wrapped" data-image="2">
+                    <div class="gift-wrap">
+                        <div class="gift-paper"></div>
+                        <div class="gift-ribbon ribbon-horizontal"></div>
+                        <div class="gift-ribbon ribbon-vertical"></div>
+                        <div class="gift-bow">🎀</div>
+                        <div class="gift-label">Click to open</div>
+                    </div>
+                    <img src="doc.png" alt="Proud moment" class="gift-content">
+                    <div class="gallery-overlay">
+                        <p>Proud moment</p>
+                    </div>
+                </div>
+                <div class="gallery-item gift-wrapped" data-image="3">
+                    <div class="gift-wrap">
+                        <div class="gift-paper"></div>
+                        <div class="gift-ribbon ribbon-horizontal"></div>
+                        <div class="gift-ribbon ribbon-vertical"></div>
+                        <div class="gift-bow">🎀</div>
+                        <div class="gift-label">Click to open</div>
+                    </div>
+                    <img src="good.png" alt="Good times" class="gift-content">
+                    <div class="gallery-overlay">
+                        <p>Good times</p>
+                    </div>
+                </div>
+                <div class="gallery-item gift-wrapped" data-image="4">
+                    <div class="gift-wrap">
+                        <div class="gift-paper"></div>
+                        <div class="gift-ribbon ribbon-horizontal"></div>
+                        <div class="gift-ribbon ribbon-vertical"></div>
+                        <div class="gift-bow">🎀</div>
+                        <div class="gift-label">Click to open</div>
+                    </div>
+                    <img src="ilu.png" alt="I love you" class="gift-content">
+                    <div class="gallery-overlay">
+                        <p>I love you</p>
+                    </div>
+                </div>
+                <div class="gallery-item gift-wrapped" data-image="5">
+                    <div class="gift-wrap">
+                        <div class="gift-paper"></div>
+                        <div class="gift-ribbon ribbon-horizontal"></div>
+                        <div class="gift-ribbon ribbon-vertical"></div>
+                        <div class="gift-bow">🎀</div>
+                        <div class="gift-label">Click to open</div>
+                    </div>
+                    <img src="prapose.png" alt="Proposed" class="gift-content">
+                    <div class="gallery-overlay">
+                        <p>Proposed</p>
+                    </div>
+                </div>
+                <div class="gallery-item gift-wrapped" data-image="6">
+                    <div class="gift-wrap">
+                        <div class="gift-paper"></div>
+                        <div class="gift-ribbon ribbon-horizontal"></div>
+                        <div class="gift-ribbon ribbon-vertical"></div>
+                        <div class="gift-bow">🎀</div>
+                        <div class="gift-label">Click to open</div>
+                    </div>
+                    <img src="laugh.png" alt="Times we laughed together" class="gift-content">
+                    <div class="gallery-overlay">
+                        <p>Times we laughed together</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Interactive Surprise Section -->
+    <section class="surprise-section" id="surprise">
+        <div class="container">
+            <h2 class="section-title">A Special Surprise</h2>
+            <button class="surprise-button" id="surprise-btn">
+                <span class="button-text">Open Your Surprise 🎁</span>
+                <span class="button-sparkle">✨</span>
+            </button>
+            <div class="surprise-messages" id="surprise-messages"></div>
+            <canvas id="confetti-canvas"></canvas>
+        </div>
+    </section>
+
+    <!-- Final Section -->
+    <section class="final-section" id="final">
+        <div class="container">
+            <h2 class="final-title">Here's to many more birthdays together ❤️</h2>
+            <p class="final-subtitle">With all my love, forever and always</p>
+            <p class="final-signature">— Jeshmean</p>
+            <div class="music-toggle-container">
+                <button class="music-toggle" id="music-toggle">
+                    <span class="music-icon">🎵</span>
+                    <span class="music-text">Play Music</span>
+                </button>
+                <audio id="background-music" loop autoplay>
+                    <source src="Raabta - PagalNew.mp3" type="audio/mpeg">
+                </audio>
+            </div>
+        </div>
+    </section>
+
+    <script src="script.js"></script>
+</body>
+</html>
